@@ -1,0 +1,5 @@
+READMEfile is updating >> .txt
+echo this is a python file >> hello.txt
+git add .
+echo READMEfile is updating
+READMEfile is updating
